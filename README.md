@@ -24,18 +24,6 @@ led teams to **ship 5 successful apps in one year**, and improved performance wi
 
 ---
 
-## 📂 Featured Projects
-- **Flagship App** → Production-grade app with Firebase + CI/CD  
-- **Flutter Package** → Published utility package on pub.dev  
-- **Architecture Demo** → Stacked + repository pattern showcase  
-- **Testing Lab** → Widget, golden & integration tests with coverage  
-- **Native Interop** → Flutter ↔ Android/iOS via platform channels  
-- **UI/Animations Kit** → Custom widgets, motion design & theming  
-
-*(Check my pinned repositories for details!)*
-
----
-
 ## 🛠️ Skills & Tools
 `Flutter` · `Dart` · `Android (Java/Kotlin)` · `Firebase` · `REST APIs`  
 `MVVM` · `Stacked` · `GetX` · `CI/CD` · `Hive`  
