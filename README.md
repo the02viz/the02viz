@@ -9,10 +9,11 @@ led teams to **ship 5 successful apps in one year**, and improved performance wi
 
 ## 🚀 What I Do
 - **Cross-platform apps** with Flutter (Android, iOS, Web)
-- **Clean architecture** (MVVM, Stacked, GetX)
+- **Clean architecture with SOLID principles** (Bloc, GetX, Stacked)
+- **Test-Driven Development (TDD)** for maintainable, bug-resistant code
+- **REST API & Firebase integration** (Auth, Firestore, FCM, Appcheck, Hosting)
 - **CI/CD pipelines** for automated testing & deployment
-- **Firebase integration** (Auth, Firestore, FCM, Appcheck, Hosting)
-- **UI/UX focus**: Figma → Flutter with smooth animations
+- **UI/UX focus**: Figma → Flutter with pixel-perfect designs
 
 ---
 
@@ -20,7 +21,7 @@ led teams to **ship 5 successful apps in one year**, and improved performance wi
 - 🎯 Boosted customer satisfaction by **20%** via UI/UX redesigns  
 - 📱 Released **5 mobile apps in one year** as team lead  
 - ⚡ Reduced app load time by **30%** with code optimization  
-- 🔒 Strengthened app security, reducing breaches by **0%**
+- 🔒 Strengthened app security, reducing breaches by **99%**
 
 ---
 
